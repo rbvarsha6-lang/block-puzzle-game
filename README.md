@@ -1,4 +1,4 @@
-# block-puzzle-game
+# Block-Puzzle-Game
 🧩 BLOCKS PUZZLE
 
 Think. Place. Clear. Conquer.
