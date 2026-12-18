@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLOCKS PUZZLE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- WELCOME SCREEN -->
+<section id="welcomeScreen" class="screen">
+  <div class="welcome-card">
+    <h1>BLOCKS <span>PUZZLE</span></h1>
+    <p class="subtitle">Think. Place. Clear. Conquer.</p>
+
+    <div class="home-profile">
+      <img id="avatarPreview"
+           src="https://placehold.co/120x120/18213c/00eaff?text=PLAYER"
+           alt="Profile picture">
+
+      <label class="upload-btn">
+        Upload Profile Picture
+        <input id="avatarInput" type="file" accept="image/*" hidden>
+      </label>
+    </div>
+
+    <label class="home-label" for="usernameInput">Username</label>
+    <input id="usernameInput"
+           class="home-username"
+           maxlength="20"
+           placeholder="Enter your username">
+
+    <button id="playBtn" class="play-btn">▶ PLAY</button>
+
+    <p id="loginMessage" class="message"></p>
+  </div>
+</section>
+  <!-- PROFILE SETUP -->
+  <section id="profileScreen" class="screen hidden">
+    <div class="profile-card">
+      <h1>CREATE YOUR PROFILE</h1>
+      <p class="subtitle">Set up your player identity.</p>
+
+      <div class="avatar-area">
+        <img id="avatarPreview" alt="Profile picture"
+             src="https://placehold.co/120x120/18213c/00eaff?text=PLAYER">
+        <label class="upload-btn">
+          Upload Picture
+          <input id="avatarInput" type="file" accept="image/*" hidden>
+        </label>
+        <button id="skipPictureBtn" class="text-btn">Skip picture</button>
+      </div>
+
+      <label for="usernameInput">Username</label>
+      <input id="usernameInput" maxlength="20"
+             placeholder="Enter your username">
+
+      <label for="ageInput">Age</label>
+      <input id="ageInput" type="number" min="13" max="99"
+             placeholder="Enter your age">
+
+      <button id="saveProfileBtn">Continue</button>
+      <p id="profileMessage" class="message"></p>
+    </div>
+  </section>
+
+  <!-- LEVEL SELECTION -->
+  <section id="levelsScreen" class="screen hidden">
+    <div class="levels-container">
+      <div class="top-profile">
+        <img id="smallAvatar" alt="Player avatar"
+             src="https://placehold.co/60x60/18213c/00eaff?text=P">
+        <div>
+          <h2 id="playerName">Player</h2>
+          <p id="playerDetails">Guest Player</p>
+        </div>
+        <button id="signOutBtn" class="small-button">Sign out</button>
+      </div>
+
+      <h1>SELECT LEVEL</h1>
+      <p class="subtitle">Complete levels to unlock new challenges.</p>
+
+      <div class="level-summary">
+        <span>Unlocked: <strong id="unlockedCount">1</strong> / 1000</span>
+        <span>Total score: <strong id="menuTotalScore">0</strong></span>
+      </div>
+
+      <div class="badge-section">
+        <h2>YOUR ACHIEVEMENTS</h2>
+        <div id="badgeCollection" class="badge-collection"></div>
+      </div>
+
+      <div id="levelGrid" class="level-grid"></div>
+    </div>
+  </section>
+
+  <!-- GAME SCREEN -->
+  <section id="gameScreen" class="screen hidden">
+    <main class="game">
+      <div class="game-heading">
+        <button id="backToLevelsBtn" class="back-button">← Levels</button>
+        <h1>BLOCKS <span>PUZZLE</span></h1>
+      </div>
+
+      <section class="stats">
+        <div class="stat">
+          <small>LEVEL</small>
+          <strong id="level">1</strong>
+        </div>
+        <div class="stat">
+          <small>LEVEL SCORE</small>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <small>TOTAL SCORE</small>
+          <strong id="totalScore">0</strong>
+        </div>
+        <div class="stat">
+          <small>TARGET</small>
+          <strong id="target">200</strong>
+        </div>
+      </section>
+
+      <div class="progress-area">
+        <div class="progress-info">
+          <span id="difficulty">EASY</span>
+          <span id="progressText">0 / 200</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress"></div>
+        </div>
+      </div>
+
+      <section class="game-area">
+        <div class="board" id="board"></div>
+
+        <aside class="side-panel">
+          <h2>YOUR BLOCKS</h2>
+          <p>Drag a block onto the board</p>
+          <div id="pieces" class="pieces"></div>
+          <button id="restartBtn">Restart Board</button>
+        </aside>
+      </section>
+
+      <div id="message">Let's play!</div>
+    </main>
+  </section>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
